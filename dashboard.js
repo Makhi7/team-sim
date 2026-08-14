@@ -1,1 +1,1 @@
-function dashboard() { return 'Welcome to Dashboard'; }
+function dashboard() { return 'Welcome ' + login(); }
